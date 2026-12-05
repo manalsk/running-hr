@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments and cashes
+.venv
+.ipynb_checkpoints/
+.DS_Store
+
+# Data (not redistributable, and large)
+data/raw/
+data/interim/
+data/processed/
